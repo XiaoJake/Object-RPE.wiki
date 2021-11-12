@@ -1,0 +1,3 @@
+https://mp.weixin.qq.com/s?__biz=MzI5MTM1MTQwMw==&mid=2247527035&idx=1&sn=1f552b55770fdf24eab7a7e8b61bb230&chksm=ec13d47fdb645d69bc1e22ccef223d94703c0187e8f2ef0bb02bd36671fa5137f0a546175d26&mpshare=1&scene=1&srcid=1008S4ui4S8X63VsqvSAqvD2&sharer_sharetime=1633658429666&sharer_shareid=040ce859203a3ad6dcf8281210787564&version=3.1.18.6007&platform=win#rd
+
+我们提出了一个系统，能够通过RGB-D相机重建高度详细的目标级模型和估计6D位姿的目标。在这项工作中，我们将基于深度学习的语义分割、实例分割和6D目标姿态估计集成到最新的RGB-D映射系统中。我们利用ElasticFusion的管道作为骨干，并提出改进的配准成本函数，以充分利用过程中的语义类标签。提出的目标函数具有可调权值，用于深度、外观和语义信息通道，这些信息通道是从数据中学习的。提出了一种适用于高效计算的快速语义分割配准权预测卷积神经网络(fast - rgbd - sswp)。此外，我们的方法探索了在高质量重建系统支持的多视点下进行6D目标位姿估计。在YCB-Video数据集和一个仓库对象数据集上进行了实验验证。我们的结果表明，与其他先进的系统相比，该系统在表面重建、分割质量和精确的目标姿态估计方面表现良好。
